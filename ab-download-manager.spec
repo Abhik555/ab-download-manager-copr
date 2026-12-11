@@ -1,5 +1,5 @@
 Name:           ab-download-manager
-Version:        1.11.4
+Version:        1.12.0
 Release:        1%{?dist}
 Summary:        Fast and modern download manager
 
